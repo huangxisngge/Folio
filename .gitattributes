@@ -1,0 +1,7 @@
+* text=auto
+
+*.png binary
+*.pdf binary
+*.mp4 binary
+*.sqlite binary
+*.docx binary
